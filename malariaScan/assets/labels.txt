@@ -1,0 +1,6 @@
+WBC
+difficult
+p-falciparum
+p-malariae
+p-ovale
+p-vivax
